@@ -43,11 +43,11 @@ not a medical device.
 
 ## Skills
 
-**Programming:** Python · SQL · Dart
-**Machine learning:** PyTorch · scikit-learn · Hugging Face · OpenCV · computer vision · NLP · deep learning
-**Generative AI:** RAG · FAISS · LangChain · Mistral · embeddings · reranking · LLM evaluation
-**Data engineering:** PostgreSQL · Oracle · ETL · data warehousing (Kimball) · Docker · Git
-**Development:** FastAPI · Flask · Streamlit · Flutter · REST APIs · pytest · GitHub Actions
+- **Programming:** Python · SQL · Dart
+- **Machine learning:** PyTorch · scikit-learn · Hugging Face · OpenCV · computer vision · NLP · deep learning
+- **Generative AI:** RAG · FAISS · LangChain · Mistral · embeddings · reranking · LLM evaluation
+- **Data engineering:** PostgreSQL · Oracle · ETL · data warehousing (Kimball) · Docker · Git
+- **Development:** FastAPI · Flask · Streamlit · Flutter · REST APIs · pytest · GitHub Actions
 
 ## Contact
 
