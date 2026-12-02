@@ -32,6 +32,13 @@ Reconstruction of my 2025 internship project at CHU Mohammed VI, Oujda; research
 not a medical device.
 `Flutter` `Dart` `FastAPI` `PyTorch` `Hugging Face` `SAM` `OpenCV` `Open3D` `Three.js`
 
+### [sme-sales-report-automation](https://github.com/ChaimaeRouineb/sme-sales-report-automation)
+Monthly sales reporting for an SME in one command: messy Excel/CSV files from six branches are
+cleaned and validated (every anomaly logged, bad lines sent back for correction), loaded into SQL,
+and turned into a formatted Excel workbook, a PDF report and an HTML dashboard. Synthetic Moroccan
+demo data (MAD), 64 tests.
+`Python` `pandas` `SQL` `SQLite` `data quality` `openpyxl` `ReportLab` `Jinja2`
+
 ## Experience
 
 - **AI R&D intern, CESI LINEACT, Dijon (2026)**: audio-video emotion recognition (PyTorch,
